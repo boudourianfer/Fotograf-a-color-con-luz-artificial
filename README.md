@@ -1,1 +1,2 @@
-# Fotograf-a-color-con-luz-artificial
+# Fotografía-color-con-luz-artificial
+La luz artificial presenta la ventaja de ser controlable, a diferencia de la luz natural que varía constantemente. Sin embargo, puede generar subexposición o dominantes de color si no se emplean emulsiones específicas. Las lámparas domésticas requieren exposiciones largas y tienden a producir tonos cálidos indeseados, por lo que se recomiendan fuentes diseñadas para fotografía. La iluminación frontal y el uso de una o dos fuentes equilibradas permiten una reproducción más uniforme del color. 
